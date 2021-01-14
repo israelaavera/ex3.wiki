@@ -7,8 +7,8 @@
   [Graph implementation](https://github.com/israelaavera/ex3/wiki/Graph-implementation)
 
 ### Classes
-  [NodeData](https://github.com/israelaavera/ex3/wiki/Graph-implementation#nodedata--)
+*   [NodeData](https://github.com/israelaavera/ex3/wiki/Graph-implementation#nodedata--)
 
-  [DiGraph](https://github.com/israelaavera/ex3/wiki/Graph-implementation#digraph-implements-graphinterface---)
+*   [DiGraph](https://github.com/israelaavera/ex3/wiki/Graph-implementation#digraph-implements-graphinterface---)
 
-  [GraphAlgo](https://github.com/israelaavera/ex3/wiki/Graph-implementation#graphalgo-implements-graphalgointerface--)
+*   [GraphAlgo](https://github.com/israelaavera/ex3/wiki/Graph-implementation#graphalgo-implements-graphalgointerface--)
